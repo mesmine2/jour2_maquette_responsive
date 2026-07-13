@@ -1,0 +1,21 @@
+.container {
+    display: flex;
+    height: calc(100vh - 200px);
+    /* font-size: 2rem; */
+    font-weight: bold;
+    color:white;
+    margin-top:6px;
+}
+
+@media  (max-width: 900px) {
+    .container{
+        flex-direction:column;
+    }
+    
+}
+.main{
+    flex:2;
+}
+.aside{
+    flex:1;
+}

@@ -1,0 +1,12 @@
+aside{
+
+background-color: orange;
+display: flex;
+justify-content: center;
+align-items: center;
+font-weight: bold;
+font-size: 2rem;
+color: white;
+height: 100%;
+width:100%
+}

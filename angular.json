@@ -5,6 +5,11 @@
     "packageManager": "npm"
   },
   "newProjectRoot": "projects",
+  "schematics": {
+    "@schematics/angular:component": {
+      "type": "component"
+    }
+  },
   "projects": {
     "JOUR1": {
       "projectType": "application",
@@ -54,6 +59,9 @@
         },
         "serve": {
           "builder": "@angular/build:dev-server",
+          "options": {
+            "allowedHosts": ["new-app-angular.test"]
+          },
           "configurations": {
             "production": {
               "buildTarget": "JOUR1:build:production"

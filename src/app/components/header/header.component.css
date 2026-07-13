@@ -1,0 +1,11 @@
+header {
+height: 100px;
+background-color: #4F46E5;
+color: white;
+text-align: center;
+display: flex;
+justify-content: center;
+align-items: center;
+font-weight: bold;
+font-size: 2rem;
+}
